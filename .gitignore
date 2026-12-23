@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.mdf
+*.ldf
+*.bak
+Users_Directory/
+Product_Directory/
