@@ -13,6 +13,7 @@ namespace Cafe_Shop_Management_System
     {
         public static void Upgrade()
         {
+            AppPaths.EnsureDatabase();
             // back up once, before the first structure change; if this fails nothing is changed
             if (Db.Get("SELECT OBJECT_ID('customers','U')").Rows[0][0] == DBNull.Value)
             {
