@@ -62,4 +62,4 @@ A Windows desktop point-of-sale and management app for a coffee shop, built with
 Username `admin`, password `admin123`. You will be asked to change the password.
 
 ## Author
-*Your name here*
+*Your name here* Tha devid
